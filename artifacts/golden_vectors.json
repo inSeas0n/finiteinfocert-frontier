@@ -1,0 +1,1043 @@
+{
+  "schema": "finiteinfocert-golden-vectors-v1",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "vector_count": 44,
+  "vectors": [
+    {
+      "id": "GV-FI1A-01",
+      "pillar": "FI1",
+      "law": "FI1a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 4}, {"num": 3, "den": 4}],
+        "M": 2,
+        "kM": 1,
+        "eps": {"num": 1, "den": 4},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 2},
+        "m_times_beta_dual": {"num": 1, "den": 1},
+        "huffman_len": {"num": 1, "den": 1},
+        "vlf_optimal_time": {"num": 1, "den": 1},
+        "vlf_unclamped_time": {"num": 1, "den": 1},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-FI1A-02",
+      "pillar": "FI1",
+      "law": "FI1a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 3, "den": 5}, {"num": 2, "den": 5}],
+        "Q": [{"num": 1, "den": 5}, {"num": 4, "den": 5}],
+        "M": 2,
+        "kM": 1,
+        "eps": {"num": 1, "den": 5},
+        "delta": {"num": 1, "den": 4},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 3, "den": 4},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 2, "den": 5},
+        "m_times_beta_dual": {"num": 4, "den": 5},
+        "huffman_len": {"num": 1, "den": 1},
+        "vlf_optimal_time": {"num": 4, "den": 5},
+        "vlf_unclamped_time": {"num": 4, "den": 5},
+        "vlf_second_order_coeff": {"num": -3, "den": 4}
+      }
+    },
+    {
+      "id": "GV-FI1A-03",
+      "pillar": "FI1",
+      "law": "FI1a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}],
+        "Q": [{"num": 1, "den": 8}, {"num": 1, "den": 8}, {"num": 1, "den": 4}, {"num": 1, "den": 2}],
+        "M": 2,
+        "kM": 1,
+        "eps": {"num": 1, "den": 4},
+        "delta": {"num": 1, "den": 3},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 2, "den": 3},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 2},
+        "m_times_beta_dual": {"num": 1, "den": 1},
+        "huffman_len": {"num": 1, "den": 1},
+        "vlf_optimal_time": {"num": 3, "den": 4},
+        "vlf_unclamped_time": {"num": 3, "den": 4},
+        "vlf_second_order_coeff": {"num": -2, "den": 3}
+      }
+    },
+    {
+      "id": "GV-FI1B-04",
+      "pillar": "FI1",
+      "law": "FI1b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 6}, {"num": 5, "den": 6}],
+        "M": 3,
+        "kM": 1,
+        "eps": {"num": 1, "den": 3},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 3},
+        "m_times_beta_dual": {"num": 1, "den": 1},
+        "huffman_len": {"num": 5, "den": 3},
+        "vlf_optimal_time": {"num": 5, "den": 3},
+        "vlf_unclamped_time": {"num": 5, "den": 3},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-FI1B-05",
+      "pillar": "FI1",
+      "law": "FI1b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 6}, {"num": 5, "den": 6}],
+        "M": 3,
+        "kM": 1,
+        "eps": {"num": 3, "den": 4},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": -1, "den": 12},
+        "m_times_beta_dual": {"num": -1, "den": 4},
+        "huffman_len": {"num": 5, "den": 3},
+        "vlf_optimal_time": {"num": 0, "den": 1},
+        "vlf_unclamped_time": {"num": -5, "den": 12},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-FI1B-06",
+      "pillar": "FI1",
+      "law": "FI1b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 10}, {"num": 9, "den": 10}],
+        "M": 5,
+        "kM": 2,
+        "eps": {"num": 2, "den": 5},
+        "delta": {"num": 1, "den": 5},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 4, "den": 5},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 5},
+        "m_times_beta_dual": {"num": 1, "den": 1},
+        "huffman_len": {"num": 12, "den": 5},
+        "vlf_optimal_time": {"num": 3, "den": 2},
+        "vlf_unclamped_time": {"num": 3, "den": 2},
+        "vlf_second_order_coeff": {"num": -4, "den": 5}
+      }
+    },
+    {
+      "id": "GV-FI1B-07",
+      "pillar": "FI1",
+      "law": "FI1b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 12}, {"num": 11, "den": 12}],
+        "M": 6,
+        "kM": 2,
+        "eps": {"num": 1, "den": 2},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 12},
+        "m_times_beta_dual": {"num": 1, "den": 2},
+        "huffman_len": {"num": 8, "den": 3},
+        "vlf_optimal_time": {"num": 32, "den": 15},
+        "vlf_unclamped_time": {"num": 32, "den": 15},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-BUG1A-08",
+      "pillar": "FI1",
+      "law": "BUG1a",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 4}, {"num": 3, "den": 4}],
+        "M": 4,
+        "kM": 2,
+        "eps": {"num": 1, "den": 4},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 1, "den": 2},
+        "m_times_beta_dual": {"num": 2, "den": 1},
+        "huffman_len": {"num": 2, "den": 1},
+        "vlf_optimal_time": {"num": 8, "den": 3},
+        "vlf_unclamped_time": {"num": 8, "den": 3},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-BUG1B-09",
+      "pillar": "FI1",
+      "law": "BUG1b",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "P": [{"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "Q": [{"num": 1, "den": 6}, {"num": 5, "den": 6}],
+        "M": 3,
+        "kM": 2,
+        "eps": {"num": 0, "den": 1},
+        "delta": {"num": 1, "den": 2},
+        "gamma": {"num": 1, "den": 1},
+        "C": {"num": 1, "den": 2},
+        "C1": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "beta_dual": {"num": 2, "den": 3},
+        "m_times_beta_dual": {"num": 2, "den": 1},
+        "huffman_len": {"num": 4, "den": 3},
+        "vlf_optimal_time": {"num": 8, "den": 3},
+        "vlf_unclamped_time": {"num": 8, "den": 3},
+        "vlf_second_order_coeff": {"num": -1, "den": 2}
+      }
+    },
+    {
+      "id": "GV-FI2A-10",
+      "pillar": "FI2",
+      "law": "FI2a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[1, 1], [2, 0], [3, 0], [4, 0]],
+        "M": 8,
+        "p_comp": {"num": 1, "den": 16},
+        "u": [{"num": 1, "den": 8}, {"num": 3, "den": 8}, {"num": 5, "den": 8}, {"num": 7, "den": 8}],
+        "p": [{"num": 2, "den": 5}, {"num": 3, "den": 10}, {"num": 1, "den": 5}, {"num": 1, "den": 10}]
+      },
+      "outputs": {
+        "metric_d": {"num": 1, "den": 16},
+        "diag_term": {"num": 1, "den": 16},
+        "u_stat": {"num": 0, "den": 1},
+        "orb_rcu": {"num": 7, "den": 16},
+        "metric_mu": {"num": 3, "den": 32}
+      }
+    },
+    {
+      "id": "GV-FI2A-11",
+      "pillar": "FI2",
+      "law": "FI2a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[1, 1], [2, 1], [3, 1], [4, 1]],
+        "M": 4,
+        "p_comp": {"num": 1, "den": 4},
+        "u": [{"num": 1, "den": 8}, {"num": 3, "den": 8}, {"num": 5, "den": 8}, {"num": 7, "den": 8}],
+        "p": [{"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}]
+      },
+      "outputs": {
+        "metric_d": {"num": 5, "den": 8},
+        "diag_term": {"num": 1, "den": 4},
+        "u_stat": {"num": 1, "den": 2},
+        "orb_rcu": {"num": 3, "den": 4},
+        "metric_mu": {"num": 1, "den": 8}
+      }
+    },
+    {
+      "id": "GV-FI2A-12",
+      "pillar": "FI2",
+      "law": "FI2a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[10, 0], [20, 1], [30, 0], [40, 1], [50, 0]],
+        "M": 16,
+        "p_comp": {"num": 1, "den": 8},
+        "u": [{"num": 1, "den": 10}, {"num": 3, "den": 10}, {"num": 1, "den": 2}, {"num": 7, "den": 10}, {"num": 9, "den": 10}],
+        "p": [{"num": 4, "den": 9}, {"num": 1, "den": 3}, {"num": 1, "den": 4}, {"num": 1, "den": 5}, {"num": 1, "den": 10}]
+      },
+      "outputs": {
+        "metric_d": {"num": 6, "den": 25},
+        "diag_term": {"num": 2, "den": 25},
+        "u_stat": {"num": 1, "den": 5},
+        "orb_rcu": {"num": 1, "den": 1},
+        "metric_mu": {"num": 899, "den": 9000}
+      }
+    },
+    {
+      "id": "GV-FI2A-13",
+      "pillar": "FI2",
+      "law": "FI2a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[5, 1], [5, 0], [10, 1], [15, 0], [15, 1], [20, 0]],
+        "M": 32,
+        "p_comp": {"num": 1, "den": 64},
+        "u": [{"num": 1, "den": 4}, {"num": 3, "den": 4}],
+        "p": [{"num": 1, "den": 3}, {"num": 1, "den": 6}]
+      },
+      "outputs": {
+        "metric_d": {"num": 2, "den": 9},
+        "diag_term": {"num": 1, "den": 12},
+        "u_stat": {"num": 1, "den": 6},
+        "orb_rcu": {"num": 31, "den": 64},
+        "metric_mu": {"num": 5, "den": 48}
+      }
+    },
+    {
+      "id": "GV-FI2B-14",
+      "pillar": "FI2",
+      "law": "FI2b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[1, 0], [2, 1], [3, 1]],
+        "M": 2,
+        "p_comp": {"num": 1, "den": 3},
+        "u": [{"num": 1, "den": 2}],
+        "p": [{"num": 1, "den": 3}]
+      },
+      "outputs": {
+        "metric_d": {"num": 5, "den": 9},
+        "diag_term": {"num": 2, "den": 9},
+        "u_stat": {"num": 1, "den": 2},
+        "orb_rcu": {"num": 1, "den": 3},
+        "metric_mu": {"num": 1, "den": 6}
+      }
+    },
+    {
+      "id": "GV-FI2B-15",
+      "pillar": "FI2",
+      "law": "FI2b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "pairs": [[1, 1], [2, 0], [3, 1], [4, 0], [5, 1], [6, 0], [7, 1], [8, 0]],
+        "M": 10,
+        "p_comp": {"num": 1, "den": 20},
+        "u": [{"num": 1, "den": 6}, {"num": 1, "den": 2}, {"num": 5, "den": 6}],
+        "p": [{"num": 9, "den": 20}, {"num": 1, "den": 4}, {"num": 1, "den": 10}]
+      },
+      "outputs": {
+        "metric_d": {"num": 1, "den": 4},
+        "diag_term": {"num": 1, "den": 16},
+        "u_stat": {"num": 3, "den": 14},
+        "orb_rcu": {"num": 9, "den": 20},
+        "metric_mu": {"num": 17, "den": 180}
+      }
+    },
+    {
+      "id": "GV-BUG2A-16",
+      "pillar": "FI2",
+      "law": "BUG2a",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "pairs": [[1, 2], [2, 0], [3, 0], [4, 0]],
+        "M": 8,
+        "p_comp": {"num": 1, "den": 16},
+        "u": [{"num": 1, "den": 8}, {"num": 3, "den": 8}, {"num": 5, "den": 8}, {"num": 7, "den": 8}],
+        "p": [{"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}, {"num": 1, "den": 4}]
+      },
+      "outputs": {
+        "metric_d": {"num": 1, "den": 8},
+        "diag_term": {"num": 1, "den": 8},
+        "u_stat": {"num": 0, "den": 1},
+        "orb_rcu": {"num": 7, "den": 16},
+        "metric_mu": {"num": 1, "den": 8}
+      }
+    },
+    {
+      "id": "GV-BUG2B-17",
+      "pillar": "FI2",
+      "law": "BUG2b",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "pairs": [[1, 1], [2, 0], [3, 0], [4, 0]],
+        "M": 8,
+        "p_comp": {"num": 1, "den": 16},
+        "u": [{"num": 1, "den": 8}, {"num": 3, "den": 8}, {"num": 5, "den": 8}, {"num": 7, "den": 8}],
+        "p": [{"num": 3, "den": 5}, {"num": 3, "den": 5}, {"num": 3, "den": 5}, {"num": 3, "den": 5}]
+      },
+      "outputs": {
+        "metric_d": {"num": 1, "den": 16},
+        "diag_term": {"num": 1, "den": 16},
+        "u_stat": {"num": 0, "den": 1},
+        "orb_rcu": {"num": 7, "den": 16},
+        "metric_mu": {"num": 3, "den": 10}
+      }
+    },
+    {
+      "id": "GV-FI3A-18",
+      "pillar": "FI3",
+      "law": "FI3a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 10,
+        "V": {"num": 2, "den": 1},
+        "T": {"num": 12, "den": 1},
+        "alpha": {"num": 1, "den": 1},
+        "z": {"num": 3, "den": 1},
+        "c": {"num": 1, "den": 2},
+        "phi": {"num": 1, "den": 4},
+        "u": {"num": -2, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 8, "den": 1},
+        "cf_skew_shift": {"num": 8, "den": 1},
+        "edgeworth_e3": {"num": 5, "den": 2},
+        "q_weighted_density": {"num": 1, "den": 5}
+      }
+    },
+    {
+      "id": "GV-FI3A-19",
+      "pillar": "FI3",
+      "law": "FI3a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 12,
+        "V": {"num": 1, "den": 1},
+        "T": {"num": -6, "den": 1},
+        "alpha": {"num": -2, "den": 1},
+        "z": {"num": 2, "den": 1},
+        "c": {"num": -1, "den": 2},
+        "phi": {"num": 1, "den": 2},
+        "u": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": -3, "den": 1},
+        "cf_skew_shift": {"num": -3, "den": 1},
+        "edgeworth_e3": {"num": 5, "den": 6},
+        "q_weighted_density": {"num": 5, "den": 12}
+      }
+    },
+    {
+      "id": "GV-FI3A-20",
+      "pillar": "FI3",
+      "law": "FI3a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 20,
+        "V": {"num": 3, "den": 2},
+        "T": {"num": 27, "den": 4},
+        "alpha": {"num": 1, "den": 1},
+        "z": {"num": -1, "den": 1},
+        "c": {"num": 3, "den": 4},
+        "phi": {"num": 1, "den": 3},
+        "u": {"num": -100, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 0, "den": 1},
+        "cf_skew_shift": {"num": 0, "den": 1},
+        "edgeworth_e3": {"num": 5, "den": 4},
+        "q_weighted_density": {"num": 0, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI3A-21",
+      "pillar": "FI3",
+      "law": "FI3a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 16,
+        "V": {"num": 5, "den": 4},
+        "T": {"num": 0, "den": 1},
+        "alpha": {"num": 0, "den": 1},
+        "z": {"num": 0, "den": 1},
+        "c": {"num": 0, "den": 1},
+        "phi": {"num": 2, "den": 5},
+        "u": {"num": 3, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 0, "den": 1},
+        "cf_skew_shift": {"num": 0, "den": 1},
+        "edgeworth_e3": {"num": 1, "den": 1},
+        "q_weighted_density": {"num": 2, "den": 5}
+      }
+    },
+    {
+      "id": "GV-FI3B-22",
+      "pillar": "FI3",
+      "law": "FI3b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 8,
+        "V": {"num": 1, "den": 1},
+        "T": {"num": 3, "den": 1},
+        "alpha": {"num": 1, "den": 1},
+        "z": {"num": -2, "den": 1},
+        "c": {"num": 3, "den": 1},
+        "phi": {"num": 1, "den": 5},
+        "u": {"num": 0, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 3, "den": 2},
+        "cf_skew_shift": {"num": 3, "den": 2},
+        "edgeworth_e3": {"num": 0, "den": 1},
+        "q_weighted_density": {"num": 1, "den": 5}
+      }
+    },
+    {
+      "id": "GV-FI3B-23",
+      "pillar": "FI3",
+      "law": "FI3b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "n": 12,
+        "V": {"num": 9, "den": 25},
+        "T": {"num": 972, "den": 3125},
+        "alpha": {"num": 4, "den": 5},
+        "z": {"num": 0, "den": 1},
+        "c": {"num": 77, "den": 100},
+        "phi": {"num": 2, "den": 5},
+        "u": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": -18, "den": 125},
+        "cf_skew_shift": {"num": -18, "den": 125},
+        "edgeworth_e3": {"num": 1, "den": 1},
+        "q_weighted_density": {"num": 32, "den": 75}
+      }
+    },
+    {
+      "id": "GV-BUG3A-24",
+      "pillar": "FI3",
+      "law": "BUG3a",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "n": 10,
+        "V": {"num": 2, "den": 1},
+        "T": {"num": 12, "den": 1},
+        "alpha": {"num": 1, "den": 2},
+        "z": {"num": 3, "den": 1},
+        "c": {"num": 1, "den": 2},
+        "phi": {"num": 1, "den": 4},
+        "u": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 4, "den": 1},
+        "cf_skew_shift": {"num": 8, "den": 1},
+        "edgeworth_e3": {"num": 5, "den": 2},
+        "q_weighted_density": {"num": 21, "den": 80}
+      }
+    },
+    {
+      "id": "GV-BUG3B-25",
+      "pillar": "FI3",
+      "law": "BUG3b",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "n": 12,
+        "V": {"num": 9, "den": 25},
+        "T": {"num": 972, "den": 3125},
+        "alpha": {"num": 4, "den": 5},
+        "z": {"num": -5, "den": 2},
+        "c": {"num": 77, "den": 100},
+        "phi": {"num": 2, "den": 5},
+        "u": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "q_shift": {"num": 189, "den": 250},
+        "cf_skew_shift": {"num": 189, "den": 250},
+        "edgeworth_e3": {"num": -41, "den": 960},
+        "q_weighted_density": {"num": 32, "den": 75}
+      }
+    },
+    {
+      "id": "GV-FI4A-26",
+      "pillar": "FI4",
+      "law": "FI4a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 3, "den": 1}, {"num": 0, "den": 1}],
+        "y": [{"num": 2, "den": 1}, {"num": 0, "den": 1}],
+        "r1": {"num": 3, "den": 1},
+        "r2": {"num": 2, "den": 1},
+        "d": {"num": 1, "den": 1},
+        "outer_count": 12,
+        "inner_counts": [6, 1],
+        "sig": {"num": 2, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 9, "den": 1},
+        "norm_sq_y": {"num": 4, "den": 1},
+        "dist_sq": {"num": 1, "den": 1},
+        "n_vurc": 19,
+        "mac_sinr": {"num": 1, "den": 1},
+        "single_user_snr": {"num": 2, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI4A-27",
+      "pillar": "FI4",
+      "law": "FI4a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 3, "den": 1}, {"num": 4, "den": 1}, {"num": 0, "den": 1}],
+        "y": [{"num": 0, "den": 1}, {"num": 0, "den": 1}, {"num": 3, "den": 1}],
+        "r1": {"num": 5, "den": 1},
+        "r2": {"num": 3, "den": 1},
+        "d": {"num": 2, "den": 1},
+        "outer_count": 24,
+        "inner_counts": [12, 6, 1],
+        "sig": {"num": 4, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 3, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 25, "den": 1},
+        "norm_sq_y": {"num": 9, "den": 1},
+        "dist_sq": {"num": 34, "den": 1},
+        "n_vurc": 43,
+        "mac_sinr": {"num": 1, "den": 1},
+        "single_user_snr": {"num": 4, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI4A-28",
+      "pillar": "FI4",
+      "law": "FI4a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 3, "den": 2}, {"num": 3, "den": 2}, {"num": 3, "den": 2}, {"num": 3, "den": 2}],
+        "y": [{"num": 1, "den": 2}, {"num": 1, "den": 2}, {"num": 1, "den": 2}, {"num": 1, "den": 2}],
+        "r1": {"num": 3, "den": 1},
+        "r2": {"num": 1, "den": 1},
+        "d": {"num": 3, "den": 2},
+        "outer_count": 32,
+        "inner_counts": [16, 1],
+        "sig": {"num": 3, "den": 1},
+        "sigma2": {"num": 1, "den": 2},
+        "interf": {"num": 1, "den": 2}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 9, "den": 1},
+        "norm_sq_y": {"num": 1, "den": 1},
+        "dist_sq": {"num": 4, "den": 1},
+        "n_vurc": 49,
+        "mac_sinr": {"num": 3, "den": 1},
+        "single_user_snr": {"num": 6, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI4A-29",
+      "pillar": "FI4",
+      "law": "FI4a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 0, "den": 1}, {"num": 2, "den": 1}],
+        "y": [{"num": 0, "den": 1}, {"num": 0, "den": 1}],
+        "r1": {"num": 2, "den": 1},
+        "r2": {"num": 0, "den": 1},
+        "d": {"num": 2, "den": 1},
+        "outer_count": 6,
+        "inner_counts": [1],
+        "sig": {"num": 5, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 2, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 4, "den": 1},
+        "norm_sq_y": {"num": 0, "den": 1},
+        "dist_sq": {"num": 4, "den": 1},
+        "n_vurc": 7,
+        "mac_sinr": {"num": 5, "den": 3},
+        "single_user_snr": {"num": 5, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI4B-30",
+      "pillar": "FI4",
+      "law": "FI4b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 1, "den": 1}, {"num": 3, "den": 1}],
+        "y": [{"num": 1, "den": 2}, {"num": 1, "den": 2}, {"num": 1, "den": 2}, {"num": 1, "den": 2}, {"num": 0, "den": 1}, {"num": 0, "den": 1}, {"num": 0, "den": 1}, {"num": 0, "den": 1}],
+        "r1": {"num": 4, "den": 1},
+        "r2": {"num": 1, "den": 1},
+        "d": {"num": 3, "den": 1},
+        "outer_count": 240,
+        "inner_counts": [64, 16, 1],
+        "sig": {"num": 8, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 3, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 16, "den": 1},
+        "norm_sq_y": {"num": 1, "den": 1},
+        "dist_sq": {"num": 13, "den": 1},
+        "n_vurc": 321,
+        "mac_sinr": {"num": 2, "den": 1},
+        "single_user_snr": {"num": 8, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI4B-31",
+      "pillar": "FI4",
+      "law": "FI4b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "x": [{"num": 5, "den": 1}, {"num": 0, "den": 1}],
+        "y": [{"num": 1, "den": 1}, {"num": 0, "den": 1}],
+        "r1": {"num": 5, "den": 1},
+        "r2": {"num": 1, "den": 1},
+        "d": {"num": 4, "den": 1},
+        "outer_count": 100,
+        "inner_counts": [40, 10, 1],
+        "sig": {"num": 10, "den": 1},
+        "sigma2": {"num": 1, "den": 4},
+        "interf": {"num": 15, "den": 4}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 25, "den": 1},
+        "norm_sq_y": {"num": 1, "den": 1},
+        "dist_sq": {"num": 16, "den": 1},
+        "n_vurc": 151,
+        "mac_sinr": {"num": 5, "den": 2},
+        "single_user_snr": {"num": 40, "den": 1}
+      }
+    },
+    {
+      "id": "GV-BUG4A-32",
+      "pillar": "FI4",
+      "law": "BUG4a",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "x": [{"num": 2, "den": 1}, {"num": 0, "den": 1}],
+        "y": [{"num": 3, "den": 2}, {"num": 0, "den": 1}],
+        "r1": {"num": 2, "den": 1},
+        "r2": {"num": 3, "den": 2},
+        "d": {"num": 1, "den": 1},
+        "outer_count": 12,
+        "inner_counts": [6],
+        "sig": {"num": 1, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 1, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 4, "den": 1},
+        "norm_sq_y": {"num": 9, "den": 4},
+        "dist_sq": {"num": 1, "den": 4},
+        "n_vurc": 18,
+        "mac_sinr": {"num": 1, "den": 2},
+        "single_user_snr": {"num": 1, "den": 1}
+      }
+    },
+    {
+      "id": "GV-BUG4B-33",
+      "pillar": "FI4",
+      "law": "BUG4b",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "x": [{"num": 3, "den": 1}, {"num": 0, "den": 1}],
+        "y": [{"num": 1, "den": 1}, {"num": 0, "den": 1}],
+        "r1": {"num": 3, "den": 1},
+        "r2": {"num": 1, "den": 1},
+        "d": {"num": 2, "den": 1},
+        "outer_count": 12,
+        "inner_counts": [6],
+        "sig": {"num": 1, "den": 1},
+        "sigma2": {"num": 1, "den": 1},
+        "interf": {"num": 0, "den": 1}
+      },
+      "outputs": {
+        "norm_sq_x": {"num": 9, "den": 1},
+        "norm_sq_y": {"num": 1, "den": 1},
+        "dist_sq": {"num": 4, "den": 1},
+        "n_vurc": 18,
+        "mac_sinr": {"num": 1, "den": 1},
+        "single_user_snr": {"num": 1, "den": 1}
+      }
+    },
+    {
+      "id": "GV-FI5A-34",
+      "pillar": "FI5",
+      "law": "FI5a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 1,
+        "m": 3,
+        "h": 1,
+        "erasure_count_claim": 3,
+        "tensor_dists": [4, 4, 4],
+        "adv_errors_claim": 7
+      },
+      "outputs": {
+        "rm_len": 8,
+        "rm_dim": 4,
+        "rm_dist": 4,
+        "rm_rate_gap": {"num": 1, "den": 4},
+        "tensor_dist": 64,
+        "tensor_max_dist": 4,
+        "tensor_adv_radius": 7
+      }
+    },
+    {
+      "id": "GV-FI5A-35",
+      "pillar": "FI5",
+      "law": "FI5a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 2,
+        "m": 5,
+        "h": 2,
+        "erasure_count_claim": 7,
+        "tensor_dists": [8, 8],
+        "adv_errors_claim": 3
+      },
+      "outputs": {
+        "rm_len": 32,
+        "rm_dim": 16,
+        "rm_dist": 8,
+        "rm_rate_gap": {"num": 3, "den": 8},
+        "tensor_dist": 64,
+        "tensor_max_dist": 8,
+        "tensor_adv_radius": 3
+      }
+    },
+    {
+      "id": "GV-FI5A-36",
+      "pillar": "FI5",
+      "law": "FI5a",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 1,
+        "m": 4,
+        "h": 2,
+        "erasure_count_claim": 7,
+        "tensor_dists": [2, 4, 8],
+        "adv_errors_claim": 3
+      },
+      "outputs": {
+        "rm_len": 16,
+        "rm_dim": 5,
+        "rm_dist": 8,
+        "rm_rate_gap": {"num": 7, "den": 16},
+        "tensor_dist": 64,
+        "tensor_max_dist": 8,
+        "tensor_adv_radius": 3
+      }
+    },
+    {
+      "id": "GV-FI5B-37",
+      "pillar": "FI5",
+      "law": "FI5b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 0,
+        "m": 4,
+        "h": 1,
+        "erasure_count_claim": 15,
+        "tensor_dists": [3, 5, 7],
+        "adv_errors_claim": 7
+      },
+      "outputs": {
+        "rm_len": 16,
+        "rm_dim": 1,
+        "rm_dist": 16,
+        "rm_rate_gap": {"num": 1, "den": 16},
+        "tensor_dist": 105,
+        "tensor_max_dist": 7,
+        "tensor_adv_radius": 7
+      }
+    },
+    {
+      "id": "GV-FI5B-38",
+      "pillar": "FI5",
+      "law": "FI5b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 3,
+        "m": 6,
+        "h": 2,
+        "erasure_count_claim": 7,
+        "tensor_dists": [4, 4, 4, 4],
+        "adv_errors_claim": 31
+      },
+      "outputs": {
+        "rm_len": 64,
+        "rm_dim": 42,
+        "rm_dist": 8,
+        "rm_rate_gap": {"num": 9, "den": 32},
+        "tensor_dist": 256,
+        "tensor_max_dist": 4,
+        "tensor_adv_radius": 31
+      }
+    },
+    {
+      "id": "GV-FI5B-39",
+      "pillar": "FI5",
+      "law": "FI5b",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "inputs": {
+        "r": 1,
+        "m": 3,
+        "h": 0,
+        "erasure_count_claim": 0,
+        "tensor_dists": [2, 2, 2],
+        "adv_errors_claim": 1
+      },
+      "outputs": {
+        "rm_len": 8,
+        "rm_dim": 4,
+        "rm_dist": 4,
+        "rm_rate_gap": {"num": 0, "den": 1},
+        "tensor_dist": 8,
+        "tensor_max_dist": 2,
+        "tensor_adv_radius": 1
+      }
+    },
+    {
+      "id": "GV-BUG5A-40",
+      "pillar": "FI5",
+      "law": "BUG5a",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "r": 1,
+        "m": 3,
+        "h": 1,
+        "erasure_count_claim": 4,
+        "tensor_dists": [4, 4, 4],
+        "adv_errors_claim": 7
+      },
+      "outputs": {
+        "rm_len": 8,
+        "rm_dim": 4,
+        "rm_dist": 4,
+        "rm_rate_gap": {"num": 1, "den": 4},
+        "tensor_dist": 64,
+        "tensor_max_dist": 4,
+        "tensor_adv_radius": 7
+      }
+    },
+    {
+      "id": "GV-BUG5B-41",
+      "pillar": "FI5",
+      "law": "BUG5b",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "inputs": {
+        "r": 1,
+        "m": 3,
+        "h": 1,
+        "erasure_count_claim": 3,
+        "tensor_dists": [4, 4, 4],
+        "adv_errors_claim": 8
+      },
+      "outputs": {
+        "rm_len": 8,
+        "rm_dim": 4,
+        "rm_dist": 4,
+        "rm_rate_gap": {"num": 1, "den": 4},
+        "tensor_dist": 64,
+        "tensor_max_dist": 4,
+        "tensor_adv_radius": 7
+      }
+    },
+    {
+      "id": "GV-PIPE-42",
+      "pillar": "PIPELINE",
+      "law": "PIPELINE",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "pillar_verdicts": {
+        "FI1": true,
+        "FI2": true,
+        "FI3": true,
+        "FI4": true,
+        "FI5": true
+      }
+    },
+    {
+      "id": "GV-PIPE-43",
+      "pillar": "PIPELINE",
+      "law": "PIPELINE",
+      "expected_accepted": true,
+      "lean_accepted": true,
+      "pillar_verdicts": {
+        "FI1": true,
+        "FI2": true,
+        "FI3": true,
+        "FI4": true,
+        "FI5": true
+      }
+    },
+    {
+      "id": "GV-PIPE-44",
+      "pillar": "PIPELINE",
+      "law": "PIPELINE-FAIL",
+      "expected_accepted": false,
+      "lean_accepted": false,
+      "pillar_verdicts": {
+        "FI1": true,
+        "FI2": true,
+        "FI3": false,
+        "FI4": true,
+        "FI5": true
+      }
+    }
+  ]
+}

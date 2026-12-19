@@ -1,0 +1,100 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  CUDA_VISIBLE_DEVICES: "-1"
+  ELAN_NO_UPDATE: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify LF line endings and SHA256SUMS.txt
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess, sys
+          binary_ext = {".dll", ".so", ".dylib", ".png", ".pdf", ".jpg", ".jpeg", ".webp", ".npy"}
+          files = subprocess.check_output(["git", "ls-files", "-z"]).split(b"\0")
+          crlf = []
+          for raw in files:
+              if not raw:
+                  continue
+              p = pathlib.Path(raw.decode("utf-8"))
+              if p.suffix.lower() in binary_ext or not p.is_file():
+                  continue
+              if b"\r\n" in p.read_bytes():
+                  crlf.append(str(p))
+          if crlf:
+              print("CRLF detected in tracked text files:", crlf, file=sys.stderr)
+              sys.exit(1)
+          print("LF check passed across all tracked text files.")
+          PY
+          sha256sum -c SHA256SUMS.txt
+
+      - name: Install Lean 4.37.0 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          TOOLCHAIN=$(tr -d '\r\n' < lean/lean-toolchain)
+          "$HOME/.elan/bin/elan" toolchain install "$TOOLCHAIN"
+
+      - name: Build Lean 4.37.0 tower, VerifyAxioms, Challenge, EmitGoldenVectors, and 10/10 neg
+        run: |
+          set -euo pipefail
+          cd lean
+          lake build -- -DwarningAsError=true -Dwarn.sorry=true -Dlinter.unusedSimpArgs=true -Dlinter.unusedVariables=true
+          lake env lean -DwarningAsError=true -Dwarn.sorry=true VerifyAxioms.lean
+          lake env lean -DwarningAsError=true -Dwarn.sorry=true Challenge.lean
+          lake env lean -DwarningAsError=true -Dwarn.sorry=true --run EmitGoldenVectors.lean
+          for f in neg/neg_*.lean; do
+            if lake env lean "$f" >/dev/null 2>&1; then
+              echo "ERROR: negative control unexpectedly passed: $f" >&2
+              exit 1
+            fi
+            echo "PASS (expected kernel failure): $f"
+          done
+          cd ..
+          git diff --exit-code artifacts/golden_vectors.json artifacts/golden_vectors.json.sha256
+
+      - name: Compile portable C++20 scalar shared library (-ffp-contract=off)
+        run: |
+          g++ -O2 -std=c++20 -ffp-contract=off -fPIC -shared -Wall -Wextra \
+            -o artifacts/libfiniteinfo_core.so native/finiteinfo_core.cpp
+
+      - name: Install uv and sync Python environment
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Setup Python 3.12 and dependencies
+        run: |
+          uv python install 3.12
+          uv sync --locked --python 3.12 --extra dev
+
+      - name: Run ruff, format check, and ty (linux platform)
+        run: |
+          uv run --no-sync ruff check .
+          uv run --no-sync ruff format --check .
+          uv run --no-sync ty check --python-platform linux .
+
+      - name: Run Z3 symbolic suite and verify determinism
+        run: |
+          uv run --no-sync python proofs/symbolic/verify_finiteinfo_z3.py
+          git diff --exit-code artifacts/z3_report.json
+
+      - name: Run full pytest suite (0 skips)
+        run: |
+          uv run --no-sync pytest -v

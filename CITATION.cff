@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use FiniteInfoCert, please cite it using these metadata."
+type: software
+title: "FiniteInfoCert: Proof-Carrying Finite-Blocklength Meta-Converse, ORBGRAND, q-Edgeworth, VURC-MAC, and Tensor Reed-Muller Certifier"
+version: "1.0.0"
+date-released: "2026-12-18"
+license:
+  - MIT
+  - CC0-1.0
+repository-code: "https://github.com/inSeas0n/finiteinfocert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - finite-blocklength information theory
+  - meta-converse
+  - variable-length feedback
+  - ORBGRAND
+  - Edgeworth expansion
+  - q-deformation
+  - VURC sphere packing
+  - Reed-Muller codes
+  - tensor codes
+  - Lean 4
+  - formal verification
+abstract: >-
+  Proof-carrying exact-rational certifier unifying five finite-blocklength coding
+  and information-theory frontiers in constructive Pure-Init Lean 4.37.0,
+  zero-dependency C++20/AVX-512F, Z3, and Python: discrete meta-converse LP weak
+  duality and BEC VLF optimal stopping, ORBGRAND finite-n U-statistic decoding
+  and expectation barrier, deep-tail Edgeworth breakdown and q-deformed skewness
+  absorption, VURC concentric multi-shell Gaussian-MAC sphere-packing and SIC SINR,
+  and blocked/tensor Reed-Muller capacity and adversarial decoding radius.
+  Independent research by Jordan D. Endres; not affiliated with Google LLC,
+  Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.

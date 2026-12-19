@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finiteinfocert"
+version = "1.0.0"
+description = "Proof-carrying finite-blocklength meta-converse & BEC VLF stopping, ORBGRAND U-statistic decoding, q-deformed Edgeworth skewness absorption, VURC Gaussian-MAC sphere-packing, and blocked/tensor Reed-Muller capacity certifier."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [
+    { name = "Jordan D. Endres", email = "jdendres93@gmail.com" },
+]
+keywords = [
+    "finite-blocklength",
+    "information-theory",
+    "meta-converse",
+    "orbgrand",
+    "edgeworth-expansion",
+    "q-deformation",
+    "sphere-packing",
+    "reed-muller",
+    "tensor-codes",
+    "lean4",
+    "formal-verification",
+    "avx512",
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "z3-solver>=4.13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.9.0",
+    "ty>=0.0.1a1",
+]
+
+[project.scripts]
+finiteinfocert = "finiteinfocert.cli:main"
+
+[project.urls]
+Homepage = "https://jordanendres.com"
+Repository = "https://github.com/inSeas0n/finiteinfocert-frontier"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finiteinfocert"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = ["-ra"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+
+[tool.ty.environment]
+python-version = "3.12"

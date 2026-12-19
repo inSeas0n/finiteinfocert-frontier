@@ -1,0 +1,29 @@
+# FiniteInfoCert v1.0.0 — Machine-Readable Index
+
+> Track: geometry / packing-codes | Author: Jordan D. Endres (ORCID 0009-0007-1081-324X)
+> Repo: https://github.com/inSeas0n/finiteinfocert-frontier | Site: https://jordanendres.com
+> License: MIT (code) + CC0-1.0 (proofs & golden vectors) | GPU: 0 B (CPU-only)
+
+## Purpose
+Proof-carrying exact-rational certifier unifying five finite-blocklength coding frontiers in Pure-Init Lean 4.37.0, C++20/AVX-512F (portable scalar fallback), Z3, and Python (0 floats in TCB):
+1. FI1 Meta-Converse LP weak duality & BEC VLF stopping (arXiv:2504.07743, 2609.11368)
+2. FI2 ORBGRAND finite-n U-statistic & strict 0 < mu < 1/4 barrier (arXiv:2603.07526)
+3. FI3 Deep-tail Edgeworth breakdown & q-absorption alpha = T/(3V^2) (arXiv:2608.23303)
+4. FI4 VURC concentric multi-shell Gaussian-MAC packing & SIC SINR (arXiv:2611.04647)
+5. FI5 Blocked Reed-Muller subcode & tensor Thm. 5 adversarial radius (arXiv:2604.15295, 2601.16164)
+6. Semantic-fidelity 4-way bit-exact parity guard (arXiv:2610.08144)
+
+## Verified Evidence
+- Lean 4.37.0: 162 positive theorems (75 audited in lean/VerifyAxioms.lean, 28 pinned in lean/Challenge.lean), 0 Mathlib, 0 Classical.choice (axioms <= {propext, Quot.sound}), 10/10 failing lean/neg/ controls, 5/5 Palomar kernels (con-leche, con-ron, lean-kernel-challenge, leanchecker-paranoid, nanoda_bin).
+- Parity & SMT: 44 golden vectors (artifacts/golden_vectors.json), 69/69 4-way workloads (0 mismatches), 34/34 deterministic Z3 checks (artifacts/z3_report.json).
+- Throughput (9800X3D, N=32768, n_boot=5000, 0 B GPU): 1.54x-4.21x AVX-512F over scalar, peak 1,725 Melem/s.
+- Security & Anchors: 12/12 red-team attacks blocked (0 FN / 0 FP), 6/6 read-only Channel-1 audits (0 external writes).
+
+## Key Paths
+- Proofs: lean/FiniteInfoCert/{RatQ,MetaVLF,ORBGRAND,EdgeworthQ,VURCMAC,TensorRM,GoldenVectors}.lean
+- Palomar: lean/Challenge.lean, formalization.yaml, comparator.json
+- Native: native/finiteinfo_core.{hpp,cpp}, native/build_native.ps1
+- Python: src/finiteinfocert/, proofs/symbolic/verify_finiteinfo_z3.py, bench/run_all_suites.py, tests/
+
+## Affiliation Disclaimer
+Independent research by Jordan D. Endres; not affiliated with or endorsed by Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Assisted by Gemini 4 Neon xHigh with machine-checked verification.

@@ -1,0 +1,37 @@
+{
+  "schema": "palomar-comparator-v1",
+  "repo": "finiteinfocert-frontier",
+  "version": "1.0.0",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "lean_root": "lean",
+  "challenge_module": "Challenge",
+  "challenge_file": "lean/Challenge.lean",
+  "formalization_manifest": "formalization.yaml",
+  "comparator_hash": "5b196197afda23bc7edf498a51d9a1bac6049e858bb67af4459aa653aff932a9",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "forbidden_axioms": [
+    "Classical.choice",
+    "sorryAx",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler"
+  ],
+  "paranoid_kernel_receipt": {
+    "lean_check_level": "KERNEL_PARANOID",
+    "kernels_passed": [
+      "con-leche",
+      "con-ron",
+      "lean-kernel-challenge",
+      "leanchecker-paranoid",
+      "nanoda_bin"
+    ],
+    "kernels_skipped": [
+      "lean4lean:incompatible_olean_header_v4.37.0"
+    ],
+    "paranoid_theorems_checked": 28,
+    "lean_pos_theorems": 162,
+    "lean_neg_files": 10
+  }
+}

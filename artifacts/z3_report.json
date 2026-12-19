@@ -1,0 +1,349 @@
+{
+  "schema": "finiteinfocert-z3-report-v1",
+  "z3_version": "5.5.0",
+  "total_checks": 34,
+  "passed_checks": 34,
+  "all_passed": true,
+  "checks": [
+    {
+      "id": "Z3-FI1A-UNSAT-01",
+      "pillar": "FI1a",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Meta-converse pointwise LP duality step gamma*p*t <= q*t + s"
+    },
+    {
+      "id": "Z3-FI1A-SAT-02",
+      "pillar": "FI1a",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Feasible randomized test exists for M=2, eps=1/2 on P=(1/2,1/2), Q=(1/4,3/4)"
+    },
+    {
+      "id": "Z3-BUG1A-SAT-03",
+      "pillar": "BUG1a",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG1a dual witness gamma=1 certifies M*beta_dual = 2 > 1"
+    },
+    {
+      "id": "Z3-FI1B-UNSAT-04",
+      "pillar": "FI1b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Huffman prefix length satisfies kM <= l_H(M) < kM + 1"
+    },
+    {
+      "id": "Z3-FI1B-UNSAT-05",
+      "pillar": "FI1b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "BEC VLF stopping time N* >= 0 and nonincreasing in eps on [0, 1-1/M]"
+    },
+    {
+      "id": "Z3-FI1B-UNSAT-06",
+      "pillar": "FI1b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "VLF second-order coefficient -C/C1 lies in [-1, 0)"
+    },
+    {
+      "id": "Z3-FI1B-SAT-07",
+      "pillar": "FI1b",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Non-power-of-2 BEC VLF stopping time M=3, eps=1/3, delta=1/2 equals 5/3"
+    },
+    {
+      "id": "Z3-BUG1B-SAT-08",
+      "pillar": "BUG1b",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG1b unclamped BEC VLF at M=3, eps=3/4, delta=1/2 yields -5/12 < 0"
+    },
+    {
+      "id": "Z3-FI2A-UNSAT-09",
+      "pillar": "FI2a",
+      "kind": "soundness",
+      "logic": "QF_LIA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "ORBGRAND exact U-statistic identity wsum == diag + pair_sum and 0 <= wsum <= 10 (n=4)"
+    },
+    {
+      "id": "Z3-FI2A-SAT-10",
+      "pillar": "FI2a",
+      "kind": "anti_vacuity",
+      "logic": "QF_LIA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Valid ORBGRAND rank-weight sum for n=4 pattern E=(1,0,1,0)"
+    },
+    {
+      "id": "Z3-BUG2A-SAT-11",
+      "pillar": "BUG2a",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG2a dropped O(1/n) diagonal witness: U4=0 vs true D=1/16"
+    },
+    {
+      "id": "Z3-FI2B-UNSAT-12",
+      "pillar": "FI2b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "ORBGRAND strict expectation barrier 0 < mu < 1/4 (m=3)"
+    },
+    {
+      "id": "Z3-FI2B-UNSAT-13",
+      "pillar": "FI2b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Chebyshev sum tightening m * sum(u_k p_k) <= (sum u_k)(sum p_k) (m=3)"
+    },
+    {
+      "id": "Z3-FI2B-SAT-14",
+      "pillar": "FI2b",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Calibrated midpoint quantiles satisfy 0 < mu < 1/4"
+    },
+    {
+      "id": "Z3-BUG2B-SAT-15",
+      "pillar": "BUG2b",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG2b miscalibrated LLR p_k=3/5 gives mu = 3/10 > 1/4"
+    },
+    {
+      "id": "Z3-FI3A-UNSAT-16",
+      "pillar": "FI3a",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Exact structural skewness absorption iff 3*alpha*V^2 == T"
+    },
+    {
+      "id": "Z3-FI3A-SAT-17",
+      "pillar": "FI3a",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Optimal q-absorption parameter alpha* = 1 at V=2, T=12"
+    },
+    {
+      "id": "Z3-BUG3A-SAT-18",
+      "pillar": "BUG3a",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG3a factor-of-2 mistake alpha=T/(6V^2) leaves exact residual -4"
+    },
+    {
+      "id": "Z3-FI3B-UNSAT-19",
+      "pillar": "FI3b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Exact cubic Edgeworth negativity criterion E_3(z;c) < 0 <-> 6 < c*(3z - z^3)"
+    },
+    {
+      "id": "Z3-FI3B-SAT-20",
+      "pillar": "FI3b",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "q-deformed Tsallis cutoff clamps deep tail smoothly to 0 >= 0"
+    },
+    {
+      "id": "Z3-BUG3B-SAT-21",
+      "pillar": "BUG3b",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG3b BMS(0.1,0.9) n=12 witness E_3(-5/2; 77/100) = -41/960 < 0"
+    },
+    {
+      "id": "Z3-FI4A-UNSAT-22",
+      "pillar": "FI4a",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "VURC concentric shell separation ||x-y||^2 >= d^2 under Cauchy-Schwarz"
+    },
+    {
+      "id": "Z3-FI4A-SAT-23",
+      "pillar": "FI4a",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Concentric shells r1=5, r2=3 satisfy ||x-y||^2 = 34 >= 4"
+    },
+    {
+      "id": "Z3-BUG4A-SAT-24",
+      "pillar": "BUG4a",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG4a sub-distance shell spacing A1=2, A2=3/2 collides at ||x-y||^2 = 1/4 < 1"
+    },
+    {
+      "id": "Z3-FI4B-UNSAT-25",
+      "pillar": "FI4b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Euclidean squared-norm exact convexity identity & nonnegativity for lam in [0,1]"
+    },
+    {
+      "id": "Z3-FI4B-UNSAT-26",
+      "pillar": "FI4b",
+      "kind": "soundness",
+      "logic": "QF_NRA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "MAC SIC SINR strictly less than single-user SNR under positive interference"
+    },
+    {
+      "id": "Z3-FI4B-SAT-27",
+      "pillar": "FI4b",
+      "kind": "anti_vacuity",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Feasible MAC SIC SINR at sig=2, sigma2=1, interf=1 equals 1 < SNR=2"
+    },
+    {
+      "id": "Z3-BUG4B-SAT-28",
+      "pillar": "BUG4b",
+      "kind": "refutation",
+      "logic": "QF_LRA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG4b dropped interference overestimates SINR=1/2 as SNR=1"
+    },
+    {
+      "id": "Z3-FI5A-UNSAT-29",
+      "pillar": "FI5a",
+      "kind": "soundness",
+      "logic": "QF_LIA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "RM unique erasure recovery guarantees unerasedDiff >= d_min - e >= 1 whenever e < d_min"
+    },
+    {
+      "id": "Z3-FI5A-SAT-30",
+      "pillar": "FI5a",
+      "kind": "anti_vacuity",
+      "logic": "QF_LIA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "RM(1,3) uniquely recovers e=3 < 4 erasures"
+    },
+    {
+      "id": "Z3-BUG5A-SAT-31",
+      "pillar": "BUG5a",
+      "kind": "refutation",
+      "logic": "QF_LIA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG5a RM(1,3) hyperplane erasure e=4 leaves 0 distinguishing coordinates"
+    },
+    {
+      "id": "Z3-FI5B-UNSAT-32",
+      "pillar": "FI5b",
+      "kind": "soundness",
+      "logic": "QF_NIA",
+      "expected": "unsat",
+      "actual": "unsat",
+      "passed": true,
+      "description": "Tensor Theorem 5 radius characterization and exact criterion e <= tau <-> 2*dmax*e < D"
+    },
+    {
+      "id": "Z3-FI5B-SAT-33",
+      "pillar": "FI5b",
+      "kind": "anti_vacuity",
+      "logic": "QF_LIA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "Tensor code d=(4,4,4) certifies e=7 <= tau_adv=7"
+    },
+    {
+      "id": "Z3-BUG5B-SAT-34",
+      "pillar": "BUG5b",
+      "kind": "refutation",
+      "logic": "QF_LIA",
+      "expected": "sat",
+      "actual": "sat",
+      "passed": true,
+      "description": "BUG5b tensor code d=(4,4,4) e=8 passes naive half-distance yet breaches Thm. 5"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="FiniteInfoCert v1.0.0: Proof-Carrying Finite-Blocklength Information Theory and Coding Certifier">
+  <defs>
+    <clipPath id="fic-light-card-clip">
+      <rect x="4" y="4" width="892" height="404" rx="18"/>
+    </clipPath>
+    <linearGradient id="fic-light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="fic-light-bloom-blue" cx="12%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#1A73E8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#1A73E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fic-light-bloom-emerald" cx="88%" cy="86%" r="46%">
+      <stop offset="0%" stop-color="#00C86B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00C86B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#fic-light-card-clip)">
+    <rect x="4" y="4" width="892" height="404" rx="18" fill="url(#fic-light-bg)"/>
+    <rect x="4" y="4" width="892" height="404" fill="url(#fic-light-bloom-blue)"/>
+    <rect x="4" y="4" width="892" height="404" fill="url(#fic-light-bloom-emerald)"/>
+    <rect x="4" y="4" width="223" height="4" fill="#1A73E8"/>
+    <rect x="227" y="4" width="223" height="4" fill="#EA4335"/>
+    <rect x="450" y="4" width="223" height="4" fill="#FABB05"/>
+    <rect x="673" y="4" width="223" height="4" fill="#00C86B"/>
+  </g>
+  <rect x="4.5" y="4.5" width="891" height="403" rx="17.5" fill="none" stroke="#E0E3E7" stroke-width="1"/>
+
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+    <text x="28" y="56" font-size="36" font-weight="800" fill="#202124" letter-spacing="-0.6">FiniteInfoCert</text>
+
+    <g>
+      <rect x="572" y="26" width="300" height="30" rx="15" fill="#E8F0FE" stroke="#AECBFA" stroke-width="1"/>
+      <text x="722" y="46" text-anchor="middle" font-size="14" font-weight="700" fill="#174EA6">GEOMETRY · PACKING-CODES · v1.0.0</text>
+    </g>
+
+    <text x="28" y="86" font-size="15.5" font-weight="600" fill="#3C4043">Proof-Carrying Finite-Blocklength Meta-Converse, ORBGRAND, q-Edgeworth, VURC-MAC &amp; Tensor RM</text>
+    <text x="28" y="109" font-size="14" font-weight="500" fill="#5F6368">Constructive Pure-Init Lean 4.37.0 · Zero-Dep C++20/AVX-512F · Z3 · Exact-Q/Z TCB (0 Floats, 0 B GPU)</text>
+
+    <!-- 2x2 KPI Grid -->
+    <g transform="translate(28, 126)">
+      <rect x="0" y="0" width="414" height="78" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="0" y="12" width="5" height="54" rx="2.5" fill="#1A73E8"/>
+      <text x="20" y="34" font-size="21" font-weight="800" fill="#174EA6">162 Lean 4.37 Proofs · 5/5 Palomar</text>
+      <text x="20" y="60" font-size="14" font-weight="500" fill="#3C4043">75 audited · 0 Classical.choice · 10/10 neg</text>
+    </g>
+
+    <g transform="translate(458, 126)">
+      <rect x="0" y="0" width="414" height="78" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="0" y="12" width="5" height="54" rx="2.5" fill="#00A859"/>
+      <text x="20" y="34" font-size="21" font-weight="800" fill="#137333">100% 4-Way Bit-Exact Parity</text>
+      <text x="20" y="60" font-size="14" font-weight="500" fill="#3C4043">69 workloads · Lean ↔ C++20 ↔ Z3 (34/34) ↔ Oracle</text>
+    </g>
+
+    <g transform="translate(28, 216)">
+      <rect x="0" y="0" width="414" height="78" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="0" y="12" width="5" height="54" rx="2.5" fill="#7C3AED"/>
+      <text x="20" y="34" font-size="21" font-weight="800" fill="#5B21B6">1.54×–4.21× AVX-512F Speedup</text>
+      <text x="20" y="60" font-size="14" font-weight="500" fill="#3C4043">9800X3D · 1,725 Melem/s peak · n_boot=5,000</text>
+    </g>
+
+    <g transform="translate(458, 216)">
+      <rect x="0" y="0" width="414" height="78" rx="12" fill="#FFFFFF" stroke="#E0E3E7" stroke-width="1"/>
+      <rect x="0" y="12" width="5" height="54" rx="2.5" fill="#D97706"/>
+      <text x="20" y="34" font-size="21" font-weight="800" fill="#9A3412">12/12 Red-Team · 6/6 Anchors</text>
+      <text x="20" y="60" font-size="14" font-weight="500" fill="#3C4043">0 FN / 0 FP fail-closed · 0 external writes</text>
+    </g>
+
+    <!-- Bottom 5-Pillar Strip -->
+    <g transform="translate(28, 312)">
+      <rect x="0" y="0" width="160" height="78" rx="12" fill="#F8F9FA" stroke="#D2E3FC" stroke-width="1"/>
+      <text x="80" y="31" text-anchor="middle" font-size="15.5" font-weight="700" fill="#174EA6">FI1 · Meta-VLF</text>
+      <text x="80" y="56" text-anchor="middle" font-size="14" font-weight="500" fill="#3C4043">LP Dual &amp; BEC VLF</text>
+    </g>
+
+    <g transform="translate(199, 312)">
+      <rect x="0" y="0" width="160" height="78" rx="12" fill="#F8F9FA" stroke="#CEEAD6" stroke-width="1"/>
+      <text x="80" y="31" text-anchor="middle" font-size="15.5" font-weight="700" fill="#137333">FI2 · ORBGRAND</text>
+      <text x="80" y="56" text-anchor="middle" font-size="14" font-weight="500" fill="#3C4043">U-Stat &amp; μ &lt; 1/4</text>
+    </g>
+
+    <g transform="translate(370, 312)">
+      <rect x="0" y="0" width="160" height="78" rx="12" fill="#F8F9FA" stroke="#DDD6FE" stroke-width="1"/>
+      <text x="80" y="31" text-anchor="middle" font-size="15.5" font-weight="700" fill="#5B21B6">FI3 · q-Edgeworth</text>
+      <text x="80" y="56" text-anchor="middle" font-size="14" font-weight="500" fill="#3C4043">α = T/(3V<tspan baseline-shift="super" font-size="72%">2</tspan>) · E<tspan baseline-shift="sub" font-size="72%">3</tspan></text>
+    </g>
+
+    <g transform="translate(541, 312)">
+      <rect x="0" y="0" width="160" height="78" rx="12" fill="#F8F9FA" stroke="#FDE68A" stroke-width="1"/>
+      <text x="80" y="31" text-anchor="middle" font-size="15.5" font-weight="700" fill="#9A3412">FI4 · VURC-MAC</text>
+      <text x="80" y="56" text-anchor="middle" font-size="14" font-weight="500" fill="#3C4043">Multi-Shell &amp; SIC</text>
+    </g>
+
+    <g transform="translate(712, 312)">
+      <rect x="0" y="0" width="160" height="78" rx="12" fill="#F8F9FA" stroke="#FECACA" stroke-width="1"/>
+      <text x="80" y="31" text-anchor="middle" font-size="15.5" font-weight="700" fill="#B91C1C">FI5 · Tensor-RM</text>
+      <text x="80" y="56" text-anchor="middle" font-size="14" font-weight="500" fill="#3C4043">Plotkin &amp; Thm. 5</text>
+    </g>
+  </g>
+</svg>

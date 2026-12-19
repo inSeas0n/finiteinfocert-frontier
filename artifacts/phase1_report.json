@@ -1,0 +1,506 @@
+{
+  "schema": "finiteinfocert-phase1-report-v1",
+  "version": "1.0.0",
+  "gpu_vram_bytes": 0,
+  "cohort_a": {
+    "golden_vectors_4way": {
+      "schema": "finiteinfocert-4way-parity-v1",
+      "golden_vectors_sha256": "a20fa648c5e3ecfbc1875d92538ee18989d76257a69175a83d8b575fa33a23c1",
+      "vector_count": 44,
+      "pillar_counts": {
+        "FI1": 9,
+        "FI2": 8,
+        "FI3": 8,
+        "FI4": 8,
+        "FI5": 8,
+        "PIPELINE": 3
+      },
+      "native_dll_loaded": true,
+      "native_avx512f_active": true,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "parity_100pct": true
+    },
+    "parametric_sweep_workloads": 25,
+    "parametric_sweep_mismatches": 0,
+    "total_workloads": 69,
+    "parity_100pct": true
+  },
+  "cohort_b": {
+    "channel1_anchor_audits": {
+      "schema": "finiteinfocert-channel1-audit-v1",
+      "external_writes": 0,
+      "all_passed": true,
+      "sibling_json_audits": [
+        {
+          "anchor": "codeccert-frontier",
+          "mode": "live_readonly",
+          "readonly_verified": true,
+          "bytes": 64007,
+          "sha256_prefix": "f1bc37b9ab0e9eb8",
+          "extracted_items": 84,
+          "pillar_probe": "FI4",
+          "audit_passed": true,
+          "reason_code": "certified"
+        },
+        {
+          "anchor": "proxgapcert-frontier",
+          "mode": "live_readonly",
+          "readonly_verified": true,
+          "bytes": 6501,
+          "sha256_prefix": "65a87f2119a88872",
+          "extracted_items": 22,
+          "pillar_probe": "FI3",
+          "audit_passed": true,
+          "reason_code": "certified"
+        },
+        {
+          "anchor": "tannerftcert-frontier",
+          "mode": "live_readonly",
+          "readonly_verified": true,
+          "bytes": 12134,
+          "sha256_prefix": "41b98eb25616706e",
+          "extracted_items": 56,
+          "pillar_probe": "FI5",
+          "audit_passed": true,
+          "reason_code": "certified"
+        },
+        {
+          "anchor": "evalseqcert-frontier",
+          "mode": "live_readonly",
+          "readonly_verified": true,
+          "bytes": 17741,
+          "sha256_prefix": "8c54f36f3256e4ef",
+          "extracted_items": 44,
+          "pillar_probe": "FI1",
+          "audit_passed": true,
+          "reason_code": "certified"
+        },
+        {
+          "anchor": "decision_workbench",
+          "mode": "live_readonly",
+          "readonly_verified": true,
+          "bytes": 19980,
+          "sha256_prefix": "ec0089d11e9ad393",
+          "extracted_items": 11,
+          "pillar_probe": "FI3",
+          "audit_passed": true,
+          "reason_code": "certified"
+        }
+      ],
+      "ev_calibration_audit": {
+        "anchor": "ev_calibration.sqlite",
+        "mode": "live_readonly",
+        "readonly_uri_immutable": true,
+        "ev_predictions_rows": 63,
+        "exact_alpha_optimal": {
+          "num": 186624,
+          "den": 1805
+        },
+        "fi3_absorption_audit_passed": true,
+        "bms_deep_tail_breakdown_detected": true
+      }
+    },
+    "native_avx512f_active": true,
+    "cpu_platform": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "gpu_vram_bytes": 0,
+    "avx512_vs_scalar_benchmarks": {
+      "FI1_meta_converse_binary": [
+        {
+          "scalar_median_us": 12.235000031068921,
+          "avx512_median_us": 11.899999663000926,
+          "speedup_median": 1.0083333328014652,
+          "speedup_ci95_low": 0.980817383167475,
+          "speedup_ci95_high": 1.0713354031782676,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 64,
+          "inner_loops": 20,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 5.23,
+          "avx512_melem_s": 5.38
+        },
+        {
+          "scalar_median_us": 12.549999519251287,
+          "avx512_median_us": 11.79999962914735,
+          "speedup_median": 1.0657558319038758,
+          "speedup_ci95_low": 1.0569243841322309,
+          "speedup_ci95_high": 1.0920219139927139,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 512,
+          "inner_loops": 20,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 40.8,
+          "avx512_melem_s": 43.39
+        },
+        {
+          "scalar_median_us": 19.847059293704874,
+          "avx512_median_us": 13.788234997157227,
+          "speedup_median": 1.4330775955149335,
+          "speedup_ci95_low": 1.4126172674418136,
+          "speedup_ci95_high": 1.7173631303381969,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 4096,
+          "inner_loops": 17,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 206.38,
+          "avx512_melem_s": 297.06
+        },
+        {
+          "scalar_median_us": 77.22500049567316,
+          "avx512_median_us": 29.37499994004611,
+          "speedup_median": 2.5912630099440817,
+          "speedup_ci95_low": 2.5615155426411693,
+          "speedup_ci95_high": 2.6395745094286194,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 32768,
+          "inner_loops": 8,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 424.32,
+          "avx512_melem_s": 1115.51
+        }
+      ],
+      "FI2_orbgrand_n4": [
+        {
+          "scalar_median_us": 12.95555557589978,
+          "avx512_median_us": 13.12222270320894,
+          "speedup_median": 1.0265486811135847,
+          "speedup_ci95_low": 0.9813716393286379,
+          "speedup_ci95_high": 1.1650485848390486,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 64,
+          "inner_loops": 18,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 4.94,
+          "avx512_melem_s": 4.88
+        },
+        {
+          "scalar_median_us": 15.850001364015043,
+          "avx512_median_us": 13.150001177564263,
+          "speedup_median": 1.1874040769503478,
+          "speedup_ci95_low": 1.1555986289739848,
+          "speedup_ci95_high": 1.1977013324537509,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 512,
+          "inner_loops": 10,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 32.3,
+          "avx512_melem_s": 38.94
+        },
+        {
+          "scalar_median_us": 36.771428962570745,
+          "avx512_median_us": 16.871429189840065,
+          "speedup_median": 2.181393330413472,
+          "speedup_ci95_low": 2.1737289086630516,
+          "speedup_ci95_high": 2.190293705228003,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 4096,
+          "inner_loops": 14,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 111.39,
+          "avx512_melem_s": 242.78
+        },
+        {
+          "scalar_median_us": 220.3999989433214,
+          "avx512_median_us": 53.57999762054533,
+          "speedup_median": 4.206924309771143,
+          "speedup_ci95_low": 3.6981636843175973,
+          "speedup_ci95_high": 4.457836230198007,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 32768,
+          "inner_loops": 5,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 148.68,
+          "avx512_melem_s": 611.57
+        }
+      ],
+      "FI3_edgeworth_e3": [
+        {
+          "scalar_median_us": 5.69024392994257,
+          "avx512_median_us": 5.665853855245542,
+          "speedup_median": 1.0025918123696809,
+          "speedup_ci95_low": 0.9982825115968581,
+          "speedup_ci95_high": 1.0190558876110638,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 64,
+          "inner_loops": 41,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 11.25,
+          "avx512_melem_s": 11.3
+        },
+        {
+          "scalar_median_us": 6.107317082152316,
+          "avx512_median_us": 5.909756021914867,
+          "speedup_median": 1.0253112766540833,
+          "speedup_ci95_low": 0.9796078583997025,
+          "speedup_ci95_high": 1.0353136956435787,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 512,
+          "inner_loops": 41,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 83.83,
+          "avx512_melem_s": 86.64
+        },
+        {
+          "scalar_median_us": 9.190908961252056,
+          "avx512_median_us": 7.599999662488699,
+          "speedup_median": 1.1707904701734937,
+          "speedup_ci95_low": 1.073888884487384,
+          "speedup_ci95_high": 1.234223225315387,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 4096,
+          "inner_loops": 22,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 445.66,
+          "avx512_melem_s": 538.95
+        },
+        {
+          "scalar_median_us": 29.48333349195309,
+          "avx512_median_us": 18.991666972093906,
+          "speedup_median": 1.5430843423325429,
+          "speedup_ci95_low": 1.5283874120403595,
+          "speedup_ci95_high": 1.6448926794612946,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 32768,
+          "inner_loops": 12,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 1111.41,
+          "avx512_melem_s": 1725.39
+        }
+      ],
+      "FI4_vurc_dist_sq_4d": [
+        {
+          "scalar_median_us": 13.82352938355111,
+          "avx512_median_us": 13.770588659955298,
+          "speedup_median": 1.0042900369634877,
+          "speedup_ci95_low": 0.9982891851568219,
+          "speedup_ci95_high": 1.0098924860667757,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 64,
+          "inner_loops": 17,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 4.63,
+          "avx512_melem_s": 4.65
+        },
+        {
+          "scalar_median_us": 14.45294080493862,
+          "avx512_median_us": 14.064705978585955,
+          "speedup_median": 1.0306594376873346,
+          "speedup_ci95_low": 1.0237796622753719,
+          "speedup_ci95_high": 1.0359081108849844,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 512,
+          "inner_loops": 17,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 35.43,
+          "avx512_melem_s": 36.4
+        },
+        {
+          "scalar_median_us": 20.160000228012603,
+          "avx512_median_us": 16.200000148576994,
+          "speedup_median": 1.203911818904652,
+          "speedup_ci95_low": 1.1929037337412618,
+          "speedup_ci95_high": 1.3023432158952677,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 4096,
+          "inner_loops": 15,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 203.17,
+          "avx512_melem_s": 252.84
+        },
+        {
+          "scalar_median_us": 58.185714546457994,
+          "avx512_median_us": 33.057143030289026,
+          "speedup_median": 1.769129883258896,
+          "speedup_ci95_low": 1.7390745605465034,
+          "speedup_ci95_high": 1.7859340995892137,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 32768,
+          "inner_loops": 7,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 563.16,
+          "avx512_melem_s": 991.25
+        }
+      ],
+      "FI5_tensor_radius_3d": [
+        {
+          "scalar_median_us": 7.926666876301169,
+          "avx512_median_us": 7.906666724011302,
+          "speedup_median": 1.0025379671701666,
+          "speedup_ci95_low": 0.9912207298600613,
+          "speedup_ci95_high": 1.0059222110244426,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 64,
+          "inner_loops": 30,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 8.07,
+          "avx512_melem_s": 8.09
+        },
+        {
+          "scalar_median_us": 8.714285546115466,
+          "avx512_median_us": 8.721428457647562,
+          "speedup_median": 1.0045719384155203,
+          "speedup_ci95_low": 0.9745042322751817,
+          "speedup_ci95_high": 1.0535936701405462,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 512,
+          "inner_loops": 28,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 58.75,
+          "avx512_melem_s": 58.71
+        },
+        {
+          "scalar_median_us": 13.805555580701265,
+          "avx512_median_us": 13.661110844825291,
+          "speedup_median": 1.0130665383198452,
+          "speedup_ci95_low": 1.0040501946178662,
+          "speedup_ci95_high": 1.0167757861844924,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 4096,
+          "inner_loops": 18,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 296.69,
+          "avx512_melem_s": 299.83
+        },
+        {
+          "scalar_median_us": 106.24999777064659,
+          "avx512_median_us": 55.649998103035614,
+          "speedup_median": 1.9762018351343493,
+          "speedup_ci95_low": 1.8489081711287347,
+          "speedup_ci95_high": 2.01144561531471,
+          "n_replicates": 25,
+          "n_boot": 5000,
+          "n_elems": 32768,
+          "inner_loops": 4,
+          "bit_exact_parity": true,
+          "scalar_melem_s": 308.4,
+          "avx512_melem_s": 588.82
+        }
+      ]
+    }
+  },
+  "cohort_c": {
+    "total_attacks": 12,
+    "blocked_exact_code": 12,
+    "false_negatives": 0,
+    "false_positives": 0,
+    "all_passed": true,
+    "attacks": [
+      {
+        "id": "ATK-01",
+        "bug_class": "BUG1a",
+        "blocked": true,
+        "expected_code": "meta_converse_dual_breach",
+        "actual_code": "meta_converse_dual_breach",
+        "passed": true
+      },
+      {
+        "id": "ATK-02",
+        "bug_class": "BUG1b",
+        "blocked": true,
+        "expected_code": "bec_vlf_huffman_or_unclamped_neg",
+        "actual_code": "bec_vlf_huffman_or_unclamped_neg",
+        "passed": true
+      },
+      {
+        "id": "ATK-03",
+        "bug_class": "BUG2a",
+        "blocked": true,
+        "expected_code": "orbgrand_ustat_diag_omission",
+        "actual_code": "orbgrand_ustat_diag_omission",
+        "passed": true
+      },
+      {
+        "id": "ATK-04",
+        "bug_class": "BUG2b",
+        "blocked": true,
+        "expected_code": "orbgrand_mu_quarter_breach",
+        "actual_code": "orbgrand_mu_quarter_breach",
+        "passed": true
+      },
+      {
+        "id": "ATK-05",
+        "bug_class": "BUG3a",
+        "blocked": true,
+        "expected_code": "edgeworth_q_alpha_mismatch",
+        "actual_code": "edgeworth_q_alpha_mismatch",
+        "passed": true
+      },
+      {
+        "id": "ATK-06",
+        "bug_class": "BUG3b",
+        "blocked": true,
+        "expected_code": "edgeworth_negative_tail_density",
+        "actual_code": "edgeworth_negative_tail_density",
+        "passed": true
+      },
+      {
+        "id": "ATK-07",
+        "bug_class": "BUG4a",
+        "blocked": true,
+        "expected_code": "vurc_intershell_collision",
+        "actual_code": "vurc_intershell_collision",
+        "passed": true
+      },
+      {
+        "id": "ATK-08",
+        "bug_class": "BUG4b",
+        "blocked": true,
+        "expected_code": "mac_sic_interference_omitted",
+        "actual_code": "mac_sic_interference_omitted",
+        "passed": true
+      },
+      {
+        "id": "ATK-09",
+        "bug_class": "BUG5a",
+        "blocked": true,
+        "expected_code": "rm_erasure_uniqueness_breach",
+        "actual_code": "rm_erasure_uniqueness_breach",
+        "passed": true
+      },
+      {
+        "id": "ATK-10",
+        "bug_class": "BUG5b",
+        "blocked": true,
+        "expected_code": "tensor_adversarial_radius_breach",
+        "actual_code": "tensor_adversarial_radius_breach",
+        "passed": true
+      },
+      {
+        "id": "ATK-11",
+        "bug_class": "FLOAT64_MIRAGE",
+        "blocked": true,
+        "expected_code": "exact_rational_simplex_or_tail_forgery",
+        "actual_code": "exact_rational_simplex_or_tail_forgery",
+        "passed": true
+      },
+      {
+        "id": "ATK-12",
+        "bug_class": "TAMPER_SCHEMA",
+        "blocked": true,
+        "expected_code": "strict_schema_or_digest_tamper",
+        "actual_code": "strict_schema_or_digest_tamper",
+        "passed": true
+      }
+    ]
+  },
+  "all_cohorts_passed": true
+}

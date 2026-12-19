@@ -1,0 +1,13 @@
+name = "FiniteInfoCert"
+version = "1.0.0"
+defaultTargets = ["FiniteInfoCert", "Challenge"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "FiniteInfoCert"
+
+[[lean_lib]]
+name = "Challenge"
