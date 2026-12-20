@@ -4,6 +4,14 @@ type: software
 title: "FiniteInfoCert: Proof-Carrying Finite-Blocklength Meta-Converse, ORBGRAND, q-Edgeworth, VURC-MAC, and Tensor Reed-Muller Certifier"
 version: "1.0.0"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25445362"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25445362"
+    description: "Version 1.0.0 Zenodo archive"
+  - type: doi
+    value: "10.5281/zenodo.25445361"
+    description: "Concept Zenodo DOI (all versions)"
 license:
   - MIT
   - CC0-1.0

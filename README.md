@@ -13,6 +13,7 @@
   <img alt="Palomar 5/5 Kernels" src="https://img.shields.io/badge/Palomar-5%2F5_Kernels-00A859">
   <img alt="C++20 AVX-512F" src="https://img.shields.io/badge/C%2B%2B20-AVX--512F_%2B_Scalar-7C3AED">
   <img alt="License MIT and CC0-1.0" src="https://img.shields.io/badge/License-MIT_%2F_CC0--1.0-D97706">
+  <a href="https://doi.org/10.5281/zenodo.25445362"><img alt="DOI 10.5281/zenodo.25445362" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25445362-0F766E"></a>
   <a href="llms.txt"><img alt="Agents llms.txt" src="https://img.shields.io/badge/Agents-llms.txt-202124"></a>
 </p>
 
